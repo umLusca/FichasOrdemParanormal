@@ -275,9 +275,9 @@ if (!empty($category)) {
 									$qu = $qu->get_result();
 									if ($qu->num_rows) {
 										$rq = mysqli_fetch_assoc($qu);
-										$token = remember_me($rq["id"], 7, generateRandomString(3));
 										if (cryptthis($senha) === $rq["senha"] || PassCheck($senha, $rq["senha"])) {
 											logar($rq["id"]);
+											$token = remember_me($rq["id"], 7, generateRandomString(3));
 											$return["success"] = true;
 											$return["msg"] = "Sucesso ao fazer login!";
 											

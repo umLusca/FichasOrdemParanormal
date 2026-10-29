@@ -2772,7 +2772,6 @@ if (isset($_QUERY)) {
 					$qu = $qu->get_result();
 					if ($qu->num_rows) {
 						$rq = mysqli_fetch_assoc($qu);
-						$sessid = remember_me($rq["id"]);
 						if (cryptthis($senha) === $rq["senha"]) {
 							$sessid = remember_me($rq["id"]);
 							$msg = "Sucesso ao fazer login!";
