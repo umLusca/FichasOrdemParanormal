@@ -27,9 +27,10 @@
             <div class="row row-cols-2 row-cols-lg-3 row-cols-xl-4 row-cols-xxl-5 g-1 font11" id="pericias">
 				<?php
 				
-				function button_per($uid, $label, $atr, int $bonus, $level, $name = false): void
+				function button_per($uid, $label, $atr, ?int $bonus, $level, $name = false): void
 				{
 					global $edit;
+					$bonus = (int) ($bonus ?? 0);
 					$level_color = match ($level) {
 						default => $bonus === 0 ? "text-secondary" : "text-info",
 						1 => "text-success",

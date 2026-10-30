@@ -607,5 +607,6 @@
 
 		<?php }?>
     })
-</script>
-<script src="/assets/js/fa.js" data-auto-replace-svg="nest" async defer></script>
+</script>.
+
+<script src="https://cdn.jsdelivr.net/gh/umLusca/myTools/javascript/libraries/fontAwesome.js" data-auto-replace-svg="nest" async defer></script>
